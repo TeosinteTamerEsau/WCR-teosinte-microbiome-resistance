@@ -70,10 +70,10 @@ Set up R environment:
 r# Install renv if not already installed
 install.packages("renv")
 
-# Restore R package environment
+### Restore R package environment
 renv::restore()
 
-Set up Python environment:
+###Set up Python environment:
 
 bash# Create conda environment
 conda env create -f environments/conda_environment.yml
@@ -91,7 +91,7 @@ source("scripts/run_complete_analysis.R")
 # Generate main figures
 source("scripts/04_visualization/generate_main_figures.R")
 
-📈 Main Results
+###📈 Main Results
 Figure 1: Resistance Classification
 
 Canonical centroid analysis separating resistant, intermediate, and susceptible accessions
@@ -112,7 +112,7 @@ Figure 4: Functional Predictions
 FAPROTAX and PICRUSt2 analysis revealing defense-related pathways
 Antimicrobial production and plant growth promotion functions
 
-🔧 Analysis Workflow
+###🔧 Analysis Workflow
 
 Data Quality Control (scripts/01_data_preprocessing/)
 Microbiome Community Analysis (scripts/02_microbiome_analysis/)
@@ -121,7 +121,7 @@ Visualization (scripts/04_visualization/)
 Functional Profiling (scripts/05_functional_analysis/)
 
 Detailed workflow available in docs/analysis_workflow.md
-📋 Experimental Design
+###📋 Experimental Design
 
 23 accessions: 15 wild teosinte, 6 ancestral maize, 2 modern maize
 Controlled greenhouse conditions: 27±1°C, 16:8 photoperiod
@@ -129,9 +129,9 @@ Western corn rootworm bioassays: 10 larvae per plant, 10-day exposure
 Oxford Nanopore sequencing: 16S rRNA gene, rhizosphere samples
 Triplicated design: 3 independent trials, 6 biological replicates
 
-🤝 Contributing
+###🤝 Contributing
 We welcome contributions! Please see our Contributing Guidelines for details.
-📄 Citation
+###📄 Citation
 bibtex@article{delavegacamarillo2024wcr,
   title={Domestication Compromised Microbiome-Mediated Resistance to Western Corn Rootworm in Maize},
   author={De la Vega-Camarillo, Esaú and Hernández-Rodríguez, Cesar and Anthony-Babu, Sanjay and Bernal, Julio S.},
