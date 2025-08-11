@@ -91,3 +91,59 @@ source("scripts/run_complete_analysis.R")
 # Generate main figures
 source("scripts/04_visualization/generate_main_figures.R")
 
+📈 Main Results
+Figure 1: Resistance Classification
+
+Canonical centroid analysis separating resistant, intermediate, and susceptible accessions
+86.15% variance explained by first two components
+
+Figure 2: Microbiome Diversity Patterns
+
+Alpha diversity comparison across plant groups and resistance categories
+Significant differences in OTU richness and Shannon diversity
+
+Figure 3: Taxonomic Enrichment
+
+Differential abundance of beneficial bacteria in resistant vs susceptible accessions
+Key taxa: Pseudomonas, Stenotrophomonas, Bacillus
+
+Figure 4: Functional Predictions
+
+FAPROTAX and PICRUSt2 analysis revealing defense-related pathways
+Antimicrobial production and plant growth promotion functions
+
+🔧 Analysis Workflow
+
+Data Quality Control (scripts/01_data_preprocessing/)
+Microbiome Community Analysis (scripts/02_microbiome_analysis/)
+Statistical Testing (scripts/03_statistical_tests/)
+Visualization (scripts/04_visualization/)
+Functional Profiling (scripts/05_functional_analysis/)
+
+Detailed workflow available in docs/analysis_workflow.md
+📋 Experimental Design
+
+23 accessions: 15 wild teosinte, 6 ancestral maize, 2 modern maize
+Controlled greenhouse conditions: 27±1°C, 16:8 photoperiod
+Western corn rootworm bioassays: 10 larvae per plant, 10-day exposure
+Oxford Nanopore sequencing: 16S rRNA gene, rhizosphere samples
+Triplicated design: 3 independent trials, 6 biological replicates
+
+🤝 Contributing
+We welcome contributions! Please see our Contributing Guidelines for details.
+📄 Citation
+bibtex@article{delavegacamarillo2024wcr,
+  title={Domestication Compromised Microbiome-Mediated Resistance to Western Corn Rootworm in Maize},
+  author={De la Vega-Camarillo, Esaú and Hernández-Rodríguez, Cesar and Anthony-Babu, Sanjay and Bernal, Julio S.},
+  journal={[Journal Name]},
+  year={2024},
+  note={In preparation}
+}
+📞 Contact
+
+Esaú De la Vega-Camarillo: esau.delavega@tamu.edu
+Dr. Julio S. Bernal: julio.bernal@ag.tamu.edu
+Dr. Sanjay Anthony-Babu: sanjay.antonybabu@ag.tamu.edu
+
+📜 License
+This project is licensed under the MIT License - see the LICENSE file for details.
